@@ -22,11 +22,11 @@ Ficha con más detalle: [presentacion/misionapp-folleto.pdf](presentacion/mision
 
 ## Política de Privacidad
 
-[Ver política de privacidad](https://operonte.github.io/releases/misionapp/policies/privacy_policy.html)
+[Ver política de privacidad](https://misionapp-f4d93.web.app/privacy.html)
 
 ## Términos de uso
 
-[Ver términos de uso](https://operonte.github.io/releases/misionapp/policies/terms_of_use.html)
+[Ver términos de uso](https://misionapp-f4d93.web.app/terms.html)
 
 ## Descargar APK
 
